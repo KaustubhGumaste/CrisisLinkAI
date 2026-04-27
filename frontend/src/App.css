@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 22px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff4d4d;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+/* Form */
+.form-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+  padding-bottom: 50px;
+}
+
+.form-box {
+  width: 560px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+.form-box select,
+.form-box textarea,
+.form-box input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  background: white;
+  color: black;
+  box-sizing: border-box;
+}
+
+.form-box textarea {
+  min-height: 130px;
+  resize: none;
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(90deg, #ff4d4d, #ff6b6b);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255,77,77,0.35);
+}
+
+/* Result */
+.result-box {
+  margin-top: 25px;
+  background: rgba(15, 23, 42, 0.9);
+  padding: 22px;
+  border-radius: 14px;
+  border-left: 5px solid #ff4d4d;
+}
+
+.result-box h3 {
+  margin-top: 0;
+  color: #ff6b6b;
+}
+
+.result-box p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .form-box {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+}
+
+.dashboard-box {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.08);
+  padding: 22px;
+  border-radius: 14px;
+  border-left: 5px solid #00e676;
+}
+
+.dashboard-box h3 {
+  margin-top: 0;
+  color: #00e676;
+}
+
+.map-box {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.map-box h3 {
+  margin-top: 0;
+  color: #4fc3f7;
+}
