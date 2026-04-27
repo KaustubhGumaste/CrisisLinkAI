@@ -12,18 +12,21 @@ function App() {
     setResult(null);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/analyze", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({ description })
-      });
+      const response = await fetch(
+        "https://YOUR-BACKEND-NAME.onrender.com/analyze",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ description }),
+        }
+      );
 
       const data = await response.json();
       setResult(data);
     } catch (error) {
-      alert("Backend error");
+      alert("Unable to connect to backend.");
     }
 
     setLoading(false);
@@ -37,12 +40,11 @@ function App() {
 
       <section className="hero">
         <h2>Emergency Response System</h2>
-        <p>AI-powered rapid detection and dispatch</p>
+        <p>AI-powered rapid detection and dispatch platform</p>
       </section>
 
       <section className="form-section">
         <div className="form-box">
-
           <textarea
             placeholder="Describe incident..."
             value={description}
@@ -64,16 +66,29 @@ function App() {
             <>
               <div className="result-box">
                 <h3>AI Analysis Result</h3>
-                <p><strong>Type:</strong> {result.type}</p>
-                <p><strong>Severity:</strong> {result.severity}</p>
-                <p><strong>Responders:</strong> {result.responders.join(", ")}</p>
+                <p>
+                  <strong>Type:</strong> {result.type}
+                </p>
+                <p>
+                  <strong>Severity:</strong> {result.severity}
+                </p>
+                <p>
+                  <strong>Responders:</strong>{" "}
+                  {result.responders.join(", ")}
+                </p>
               </div>
 
               <div className="dashboard-box">
                 <h3>🚨 Live Incident Dashboard</h3>
-                <p><strong>Status:</strong> Responders Dispatched</p>
-                <p><strong>ETA:</strong> 6 Minutes</p>
-                <p><strong>Location:</strong> {location}</p>
+                <p>
+                  <strong>Status:</strong> Responders Dispatched
+                </p>
+                <p>
+                  <strong>ETA:</strong> 6 Minutes
+                </p>
+                <p>
+                  <strong>Location:</strong> {location}
+                </p>
               </div>
 
               <div className="map-box">
@@ -91,7 +106,6 @@ function App() {
               </div>
             </>
           )}
-
         </div>
       </section>
     </div>
